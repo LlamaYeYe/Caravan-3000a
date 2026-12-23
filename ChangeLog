@@ -1,0 +1,9 @@
+v1.0.1 - 2026-12-22 - Caravan rebuilt for the Pip-Boy 3000a
+- Rewritten from scratch with the same rules, opponents, betting, tutorial, results and sounds.
+- New two-colour screen: in Fallout: New Vegas mode orange for text and cards and green for frames, lines and bars; in Fallout 3 mode the colours swap (green text and cards, orange frames). Drawn through the small native routine CNAT.BIN (564 bytes) with an automatic fall-back to the Pip-Boy's own screen.
+- Text uses the Pip-Boy's own smooth Monofonto fonts (sizes 16 and 23 only) in orange, with a dim orange soft edge; the selected menu row, popup choice, button and hand card are a solid green fill with black text (the soft edge of black text on green is made crisp by the screen routine, so there is no orange or green fringe). All text keeps at least 32 pixels from the left and right edge of the screen.
+- New card pictures (all four suits and the joker star) drawn at two sizes, new menu, bet, match, results, tutorial and volume layouts.
+- Smaller memory footprint: a small resident core plus one screen at a time (menu, match, results, tutorial, volume, music-volume). Screens are loaded without keeping the old ones, so memory no longer fills up when you move between menu, match and results. Needs about 3,300 free blocks; below 3,600 at start the game asks first ("try anyway" or leave).
+- The flash Storage is compacted when you leave the game, so it does not fill up (not at the start).
+- Sound files, sound bank, settings file and music-volume method are unchanged (the same VOLUME_SOUND.CFG works).
+- No log files are written in normal use.
